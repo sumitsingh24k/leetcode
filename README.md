@@ -185,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/sumitsingh24k/leetcode/tree/master/0222-count-complete-tree-nodes) |
+| [0278-first-bad-version](https://github.com/sumitsingh24k/leetcode/tree/master/0278-first-bad-version) |
 | [0778-swim-in-rising-water](https://github.com/sumitsingh24k/leetcode/tree/master/0778-swim-in-rising-water) |
 | [1004-max-consecutive-ones-iii](https://github.com/sumitsingh24k/leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/sumitsingh24k/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -524,4 +525,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/sumitsingh24k/leetcode/tree/master/0229-majority-element-ii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/sumitsingh24k/leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
